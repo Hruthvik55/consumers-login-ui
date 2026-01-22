@@ -1,0 +1,27 @@
+:root {
+  /* Colors */
+  --blue-primary: #2f4394;
+  --blue-btn: #4f76a1;
+  --blue-outline: #2f5bd6;
+
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+
+  --border-color: #d1d5db;
+  --bg-light: #ffffff;
+  --bg-page: #f5f6f8;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Shadows */
+  --shadow-card: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  /* Spacing */
+  --space-xs: 6px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+}

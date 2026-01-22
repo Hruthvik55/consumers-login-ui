@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consumers Credit Union | Login</title>
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/login.css" />
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="page-loader" hidden>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+
+            <!-- LEFT: LOGO / HOME -->
+            <a href="/" class="header-logo">
+                Consumers Credit Union
+            </a>
+
+
+            <!-- RIGHT: HELP -->
+            <button class="help-btn" aria-label="Support Hub">?</button>
+
+        </div>
+    </header>
+
+
+
+    <main class="main-content has-fixed-header">
+
+        <!-- LOGIN -->
+        <section class="login-wrapper">
+            <div class="login-card">
+                <h1>Login</h1>
+
+                <form autocomplete="off">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="password-field">
+                            <input type="password" />
+                            <span class="password-toggle" aria-label="Toggle password"></span>
+
+                        </div>
+                    </div>
+
+                    <div class="form-group remember-group">
+                        <label class="switch">
+                            <input type="checkbox" />
+                            <span class="slider"></span>
+                        </label>
+                        <span>Remember Username</span>
+                    </div>
+
+                    <button type="button" class="btn-primary">Log In</button>
+
+                    <a href="#" class="forgot-link">Forgot your username or password?</a>
+
+                    <button type="button" class="btn-secondary register-btn">
+                        Register with Online Banking
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- RESET -->
+        <section class="reset-wrapper" hidden>
+            <div class="reset-card">
+
+                <h1>Reset your password</h1>
+
+                <p class="reset-description">
+                    Reset your password or resend your username below.
+                    Changing credentials will require you to re-register for biometric login.
+                </p>
+
+                <div class="form-group">
+                    <p>Select Account Type</p>
+                    <label><input type="radio" name="accountType" checked /> Personal Account</label>
+                    <label><input type="radio" name="accountType" /> Business Account</label>
+                </div>
+
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" />
+                </div>
+
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="text" placeholder="MM/DD/YYYY" />
+                </div>
+
+                <div class="form-group">
+                    <label>SSN</label>
+                    <div class="password-field">
+                        <input type="password" />
+                        <span class="password-toggle" aria-label="Toggle password"></span>
+
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-primary">Reset Password</button>
+                    <button type="button" class="btn-secondary unknown-username-btn">
+                        I Don't Know My Username
+                    </button>
+                </div>
+
+                <div class="help-box">
+                    Need more assistance?
+                    <a href="tel:8772752228">(877) 275-2228</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SUPPORT MODAL -->
+    <div class="modal-overlay support-modal" hidden>
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Support Hub</h2>
+                <button class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <p>Contact Us 24/7</p>
+                <a href="tel:8772752228">(877) 275-2228</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay register-modal" hidden>
+        <div class="modal large">
+
+            <button class="modal-close">×</button>
+
+            <h2>Get Started</h2>
+            <p class="modal-subtitle">
+                It should only take about 5 minutes to register your account.
+            </p>
+
+            <hr class="modal-divider" />
+
+            <div class="info-list">
+                <div class="info-item">
+                    <span class="info-icon"></span>
+                    <p>
+                        <strong>If you're the primary account holder:</strong>
+                        Follow the steps below to confirm your identity and create a new password.
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon"></span>
+                    <p>
+                        <strong>If you're a joint account holder:</strong>
+                        You'll be able to have your own login. Follow the steps below.
+                    </p>
+                </div>
+            </div>
+
+            <div class="register-options">
+                <div class="register-card">
+                    <span class="register-icon"></span>
+                    <div>
+                        <strong>Register as an Individual</strong>
+                        <p>Connect to your personal accounts</p>
+                    </div>
+                </div>
+
+                <div class="register-card">
+                    <span class="register-icon"></span>
+                    <div>
+                        <strong>Register as a Business</strong>
+                        <p>Connect to your business accounts</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <!-- LEFT SIDE -->
+            <div class="footer-left">
+
+                <div class="footer-links">
+                    <a href="#">Contact Us</a>
+                    <a href="#">Locations</a>
+                    <a href="#">Privacy Policy</a>
+                    <span>Routing # 271989950</span>
+                </div>
+
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/consumerscreditunion" target="_blank">
+                        <img src="assets/footer/facebook-svgrepo-com.svg" alt="Facebook">
+                    </a>
+
+                    <a href="https://www.instagram.com/myconsumers" target="_blank">
+                        <img src="assets/footer/instagram-svgrepo-com.svg" alt="Instagram">
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/consumers-credit-union-illinois/" target="_blank">
+                        <img src="assets/footer/linkedin-svgrepo-com.svg" alt="LinkedIn">
+                    </a>
+
+                    <a href="https://www.youtube.com/user/consumerscreditunion" target="_blank">
+                        <img src="assets/footer/youtube-168-svgrepo-com.svg" alt="YouTube">
+                    </a>
+                </div>
+
+
+                <div class="footer-legal">
+                    <p>
+                        Consumers Credit Union is federally insured by the National Credit Union Administration.
+                        Copyright © 2026 Consumers Credit Union.
+                    </p>
+
+                    <a href="#" class="delete-profile">Delete my Profile</a>
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="footer-right">
+                <img src="assets/footer/multi-family-home-residential-property-multi-family-house-neighbors-svgrepo-com.svg"
+                    alt="Equal Housing Opportunity" class="footer-logo housing" />
+
+                <img src="assets/footer/ncua-seeklogo.svg" alt="NCUA Insured" class="footer-logo ncua" />
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>
