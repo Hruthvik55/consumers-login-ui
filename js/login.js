@@ -12,9 +12,7 @@ const registerModal = document.querySelector(".register-modal");
 const modalCloses = document.querySelectorAll(".modal-close");
 const loader = document.querySelector(".page-loader");
 
-/* =========================
-   HELPERS
-========================= */
+
 function showLoader(ms = 300) {
   loader.classList.add("active");
   setTimeout(() => loader.classList.remove("active"), ms);
@@ -30,9 +28,7 @@ function closeModal(modal) {
   modal.setAttribute("hidden", "");  // ✅ KEY FIX
 }
 
-/* =========================
-   EVENTS
-========================= */
+
 
 // Forgot password
 forgotLink.addEventListener("click", (e) => {
@@ -72,9 +68,7 @@ document.addEventListener("click", (e) => {
 });
 
 
-/* =========================
-   PASSWORD VISIBILITY TOGGLE
-========================= */
+
 
 document.querySelectorAll(".password-toggle").forEach(toggle => {
   toggle.addEventListener("click", () => {
